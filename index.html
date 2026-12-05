@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management Form</title>
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <link rel="stylesheet" href="./assets/style.css">
+    
+</head>
+<body>
+    <div class="container mt-4">
+        <h2 class="text-center mb-4">Student Management Form</h2>
+
+        <!--student Form-->
+        <div class="card p-4 mb-4 text-center">
+           
+
+            <form id="stdForm">
+                <div class="row">
+
+                    <div class="col-md-6 mb-3">
+                        <label>Student Name :</label>
+                        <input type="text" class="formControl" id="stdName" placeholder="Name">
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+                        <label>Email :</label>
+                        <input type="text" class="formControl" id="stdEmail" placeholder="email">
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+                        <label>Contact :</label>
+                        <input type="text" class="formControl" id="stdContact" placeholder="phone">
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+                        <label>Acadmic years :</label>
+                        <select id="stdYear">
+                            <option value>Select Year</option>
+                            <option>First Year</option>
+                            <option>Second Year</option>
+                            <option>Third Year</option>
+                            <option>Fourth Year</option>
+                        </select>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label>Department :</label>
+                        <select id="stdDepartment">
+                           <option value>Select Department</option>
+                           <option>Electronics Engineering</option>
+                           <option>Computer Engineering</option>
+                           <option>Information Technology</option>
+                           <option>Electrical Engineering</option>
+                        </select>
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+                        <label>Fees Status :</label>
+                         <select id="stdFees">
+                           <option value>Select Status</option>
+                           <option>completed</option>
+                           <option>Pending</option>
+                        </select>
+                    </div>
+               </div>
+              <button type="submit" class="btn btn-primary" id="submitbtn">Add Student</button>
+               <button type="button" class="btn btn-danger d-none" id="updateBtn">Update Student</button>
+            </form>
+    </div>
+
+      <!--Student Table -->
+
+      <div class="card p-4">
+        <h5 class="mb-2 text-center">Students List</h5>
+        <table class="table table-bordered table-striped text-center">
+            <thead class="table-dark">
+                <tr>
+                    <th>Sr. No.</th>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Contact</th>
+                    <th>Department</th>
+                    <th>Acadmic Year</th>
+                    <th>Fees</th>
+                    <th>Edit</th>
+                    <th>Remove</th>
+                </tr>
+            </thead>
+
+            <tbody id="student"></tbody>
+
+        </table>
+      </div>
+    </div>
+
+
+
+
+    <script src="./assets/js/app.js"></script>
+</body>
+</html>
