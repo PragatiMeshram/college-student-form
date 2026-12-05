@@ -14,28 +14,25 @@
         <h2 class="text-center mb-4">Student Management Form</h2>
 
         <!--student Form-->
-        <div class="card p-4 mb-4 text-center">
-           
-
             <form id="stdForm">
                 <div class="row">
 
-                    <div class="col-md-6 mb-3">
+                    <div class="form-group col-md-6">
                         <label>Student Name :</label>
-                        <input type="text" class="formControl" id="stdName" placeholder="Name">
+                        <input type="text" class="form-control" id="stdName" placeholder="Name">
                     </div>
 
-                    <div class="col-md-6 mb-3">
+                    <div class="form-group col-md-6">
                         <label>Email :</label>
-                        <input type="text" class="formControl" id="stdEmail" placeholder="email">
+                        <input type="text" class="form-control" id="stdEmail" placeholder="email">
                     </div>
 
-                    <div class="col-md-6 mb-3">
+                    <div class="form-group col-md-6">
                         <label>Contact :</label>
-                        <input type="text" class="formControl" id="stdContact" placeholder="phone">
+                        <input type="text" class="form-control" id="stdContact" placeholder="phone">
                     </div>
 
-                    <div class="col-md-6 mb-3">
+                    <div class="form-group col-md-6 mt-3">
                         <label>Acadmic years :</label>
                         <select id="stdYear">
                             <option value>Select Year</option>
@@ -46,18 +43,18 @@
                         </select>
                     </div>
 
-                    <div class="col-md-6">
+                    <div class="form-group col-md-6 mt-3">
                         <label>Department :</label>
                         <select id="stdDepartment">
                            <option value>Select Department</option>
-                           <option>Electronics Engineering</option>
-                           <option>Computer Engineering</option>
-                           <option>Information Technology</option>
-                           <option>Electrical Engineering</option>
+                           <option value="Electronics">Electronics Engineering</option>
+                           <option value="Computer">Computer Engineering</option>
+                           <option value="IT">Information Technology</option>
+                           <option value="EE">Electrical Engineering</option>
                         </select>
                     </div>
 
-                    <div class="col-md-6 mb-3">
+                    <div class="form-group col-md-6">
                         <label>Fees Status :</label>
                          <select id="stdFees">
                            <option value>Select Status</option>
@@ -66,11 +63,14 @@
                         </select>
                     </div>
                </div>
-              <button type="submit" class="btn btn-primary" id="submitbtn">Add Student</button>
+            <div class="form-group text-center">
+              <button type="submit" class="btn btn-primary md-3 " id="submitbtn">Add Student</button>
+               </div>
                <button type="button" class="btn btn-danger d-none" id="updateBtn">Update Student</button>
             </form>
-    </div>
-
+    
+    <hr>
+    
       <!--Student Table -->
 
       <div class="card p-4">
