@@ -119,13 +119,6 @@ function onstudentAdd(eve){
     stdsArr.push(stdObj);
     createTable(stdsArr)
     stdForm.reset();
-
-//    swal.fire({
-//     title:`New student added`,
-//     icon:"success",
-//     timer:3000,
-//     showConfirmButton: false
-//    })
 }  
 
 // Edit function
@@ -178,12 +171,6 @@ function onEdit(ele){
 
         createTable(stdsArr)
 
-        // swal.fire({
-        //     title:"Student Updated!!",
-        //     icon:"success",
-        //     timer:2000,
-        //     showConfirmButton:false
-        // })
     }
 
     //remove function
@@ -199,12 +186,6 @@ function onEdit(ele){
             cl(studentArr)
             createTable(stdsArr)
         }
-        // swal.fire({
-        //     title:"Employee Deleted!"
-        //     icon:"success",
-        //     timer:3000,
-        //     showConfirmButton:false
-        // })
         
     }
     
